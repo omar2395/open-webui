@@ -1,8 +1,12 @@
 {
   "name": "open-webui",
-  "image": "mcr.microsoft.com/devcontainers/docker-in-docker:ubuntu",
+  "image": "mcr.microsoft.com/devcontainers/universal:2",
   "features": {
-    "ghcr.io/devcontainers/features/docker-in-docker:2": {},
+    "ghcr.io/devcontainers/features/docker-in-docker:2": {
+      "version": "latest",
+      "enableNonRootDocker": "true",
+      "moby": "true"
+    },
     "ghcr.io/devcontainers/features/github-cli:1": {}
   },
   "forwardPorts": [3000, 8080, 11434, 5173],
